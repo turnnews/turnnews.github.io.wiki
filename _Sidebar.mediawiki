@@ -1,0 +1,4 @@
+Credits
+<pre>Christian H. ------------- Owner, coder, and writer
+Dylan        ------------- Writer
+</pre>
